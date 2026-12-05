@@ -1,13 +1,13 @@
 # 免费订阅
 
-## 最近成功采集（2026-12-04 09:54:48）
+## 最近成功采集（2026-12-05 10:58:47）
 
 > 点击关注[**Telegram订阅频道**](https://t.me/proxygogogo)，可第一时间获得推送，每日定时发布，免费节点订阅。
 > 
 
 ## 节点列表（这里仅展示部分节点，查看全部节点请订阅）
 
-> wireguard://mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8%2FZog6ZW0c%3D@188.114.97.6:7281?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2%2F32&mtu=1420#US美国(ProxyGo免费节点分享)<br>ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#US美国(ProxyGo免费节点分享)<br>wireguard://oIJI1bYivodfQPsjpa8%2FX74YOPBkN9tS50Z0QVVdSFo%3D@188.114.97.168:1018?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2%2F32&mtu=1280#US美国(ProxyGo免费节点分享)<br>anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?insecure=1&security=tls&sni=sdf65h46wr.df6h451rh.xin&type=tcp&headerType=none#US美国(ProxyGo免费节点分享)<br>vless://20e565e1-3858-40bf-94e8-4ec9624fc985@help1.digikala-aparat-zula.com:443?encryption=none&security=tls&sni=wallweb8.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Budp%3A%2F%2F64.6.65.6&type=ws&host=wallweb8.pages.dev&path=%2F#US美国(ProxyGo免费节点分享)<br>vless://9f534ac4-3c58-4a16-8b74-13dff09a0cf1@8.35.211.73:2087?encryption=none&security=tls&sni=d39333476.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=d39333476.pages.dev&path=%2Fresource#US美国(ProxyGo免费节点分享)<br>
+> wireguard://mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8%2FZog6ZW0c%3D@188.114.97.6:7281?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2%2F32&mtu=1420#US美国(ProxyGo免费节点分享)<br>ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#US美国(ProxyGo免费节点分享)<br>wireguard://oIJI1bYivodfQPsjpa8%2FX74YOPBkN9tS50Z0QVVdSFo%3D@188.114.97.168:1018?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2%2F32&mtu=1280#US美国(ProxyGo免费节点分享)<br>anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?insecure=1&security=tls&sni=sdf65h46wr.df6h451rh.xin&type=tcp&headerType=none#US美国(ProxyGo免费节点分享)<br>vless://20e565e1-3858-40bf-94e8-4ec9624fc985@help1.digikala-aparat-zula.com:443?encryption=none&security=tls&sni=wallweb8.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Budp%3A%2F%2F64.6.65.6&type=ws&host=wallweb8.pages.dev&path=%2F#US美国(ProxyGo免费节点分享)<br>vless://33275620-4a54-4c21-b7e2-4297f07ee92d@cccc.88-02.kdns.fr:443?encryption=none&security=tls&sni=cccc.88-02.kdns.fr&alpn=h3&type=xhttp&host=cccc.88-02.kdns.fr&path=%2FczTFOTUIUFby5SWG0UxqQZDet5H&mode=auto#US美国(ProxyGo免费节点分享)<br>
 > 
 
 ## 订阅地址：
