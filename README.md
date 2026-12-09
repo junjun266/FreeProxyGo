@@ -1,13 +1,13 @@
 # 免费订阅
 
-## 最近成功采集（2026-12-08 09:07:48）
+## 最近成功采集（2026-12-09 10:11:28）
 
 > 点击关注[**Telegram订阅频道**](https://t.me/proxygogogo)，可第一时间获得推送，每日定时发布，免费节点订阅。
 > 
 
 ## 节点列表（这里仅展示部分节点，查看全部节点请订阅）
 
-> wireguard://mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8%2FZog6ZW0c%3D@188.114.97.6:7281?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2%2F32&mtu=1420#US美国(ProxyGo免费节点分享)<br>ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#US美国(ProxyGo免费节点分享)<br>wireguard://oIJI1bYivodfQPsjpa8%2FX74YOPBkN9tS50Z0QVVdSFo%3D@188.114.97.168:1018?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2%2F32&mtu=1280#US美国(ProxyGo免费节点分享)<br>anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?insecure=1&security=tls&sni=sdf65h46wr.df6h451rh.xin&type=tcp&headerType=none#US美国(ProxyGo免费节点分享)<br>vless://20e565e1-3858-40bf-94e8-4ec9624fc985@help1.digikala-aparat-zula.com:443?encryption=none&security=tls&sni=wallweb8.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Budp%3A%2F%2F64.6.65.6&type=ws&host=wallweb8.pages.dev&path=%2F#US美国(ProxyGo免费节点分享)<br>vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&security=reality&sni=c12d96t.es7.h1clayd.click&fp=firefox&pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&sid=81aa48dc17a132ee&type=tcp&headerType=none#US美国(ProxyGo免费节点分享)<br>
+> ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#US美国(ProxyGo免费节点分享)<br>anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?insecure=1&security=tls&sni=sdf65h46wr.df6h451rh.xin&type=tcp&headerType=none#US美国(ProxyGo免费节点分享)<br>vless://20e565e1-3858-40bf-94e8-4ec9624fc985@help1.digikala-aparat-zula.com:443?encryption=none&security=tls&sni=wallweb8.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Budp%3A%2F%2F64.6.65.6&type=ws&host=wallweb8.pages.dev&path=%2F#US美国(ProxyGo免费节点分享)<br>vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?encryption=none&security=tls&sni=201.34.142.108&fp=chrome&type=xhttp&path=%2Fassets%2Fnlrelay01%2F&mode=auto#US美国(ProxyGo免费节点分享)<br>trojan://vP%21XvZBNdw.e%2AddSgmH%21@188.114.96.3:2096?security=tls&sni=n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Ftr%2FZFttmjSqvda5ohOQ%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#US美国(ProxyGo免费节点分享)<br>
 > 
 
 ## 订阅地址：
