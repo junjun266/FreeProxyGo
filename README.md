@@ -1,13 +1,13 @@
 # 免费订阅
 
-## 最近成功采集（2026-12-11 09:18:36）
+## 最近成功采集（2026-12-12 10:23:46）
 
 > 点击关注[**Telegram订阅频道**](https://t.me/proxygogogo)，可第一时间获得推送，每日定时发布，免费节点订阅。
 > 
 
 ## 节点列表（这里仅展示部分节点，查看全部节点请订阅）
 
-> vless://6b15d456-3843-411d-9812-da7a57df4e0a@212.2.36.103:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=e9cc2et.se-p1.hopnode.icu&fp=firefox&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&sid=a712c20c9ae9fc24&type=tcp&headerType=none#(ProxyGo免费节点分享)<br>vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@89.150.40.253:443?encryption=none&security=reality&sni=c2a3fcg.de27.hopnode.icu&fp=firefox&pbk=l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s&sid=54a479e84023e8c0&spx=%2F&type=grpc&authority=&serviceName=7b9452553f64&mode=gun#(ProxyGo免费节点分享)<br>vless://69c4d58e-b232-4668-97d7-b43d96b739fb@77.83.198.35:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=6a64d6t.pl5.hopnode.icu&fp=firefox&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&sid=ade1cf236f098397&type=tcp&headerType=none#(ProxyGo免费节点分享)<br>wireguard://2PdIoQgtmQ11bJCJey7%2BEcIw05fiNwSz8Z60DcXw%2FXc%3D@8.6.112.175:903?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2%2F32&mtu=1280#(ProxyGo免费节点分享)<br>vless://eba1353a-e926-476d-b92b-5370f85467be@179.253.160.59:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=nl12.zelviroi.org&fp=edge&pbk=awCMX-oqu_IX--GT6zFN730RlDibgKpd6pRFqkZ9SGI&sid=bcc28fb511500088&type=tcp&headerType=none#(ProxyGo免费节点分享)<br>vless://7ea5cbf3-79eb-40f2-98d1-d50e51a6e3e5@187.55.160.52:443?encryption=none&security=tls&sni=thistle-reach.cdn.cachefleet.com&fp=qq&alpn=h2&type=grpc&authority=&serviceName=67h2o3erm0t9imsj&mode=gun#(ProxyGo免费节点分享)<br>
+> ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#US美国(ProxyGo免费节点分享)<br>vless://20e565e1-3858-40bf-94e8-4ec9624fc985@help1.digikala-aparat-zula.com:443?encryption=none&security=tls&sni=wallweb8.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Budp%3A%2F%2F64.6.65.6&type=ws&host=wallweb8.pages.dev&path=%2F#US美国(ProxyGo免费节点分享)<br>vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?encryption=none&security=tls&sni=201.34.142.108&fp=chrome&type=xhttp&path=%2Fassets%2Fnlrelay01%2F&mode=auto#US美国(ProxyGo免费节点分享)<br>trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#US美国(ProxyGo免费节点分享)<br>vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?encryption=none&security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=ios&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=%2F0616f2d729aa&mode=auto#US美国(ProxyGo免费节点分享)<br>vless://9f534ac4-3c58-4a16-8b74-13dff09a0cf1@8.35.211.73:2087?encryption=none&security=tls&sni=d39333476.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=d39333476.pages.dev&path=%2Fresource#US美国(ProxyGo免费节点分享)<br>
 > 
 
 ## 订阅地址：
