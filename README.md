@@ -1,13 +1,13 @@
 # 免费订阅
 
-## 最近成功采集（2026-12-15 09:32:38）
+## 最近成功采集（2026-12-16 09:36:03）
 
 > 点击关注[**Telegram订阅频道**](https://t.me/proxygogogo)，可第一时间获得推送，每日定时发布，免费节点订阅。
 > 
 
 ## 节点列表（这里仅展示部分节点，查看全部节点请订阅）
 
-> ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.36:19999?#US美国(ProxyGo免费节点分享)<br>vless://20e565e1-3858-40bf-94e8-4ec9624fc985@help1.digikala-aparat-zula.com:443?encryption=none&security=tls&sni=wallweb8.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Budp%3A%2F%2F64.6.65.6&type=ws&host=wallweb8.pages.dev&path=%2F#US美国(ProxyGo免费节点分享)<br>vless://4777d90d-265b-4927-a0d1-63f36ed1421c@201.34.142.108:443?encryption=none&security=tls&sni=201.34.142.108&fp=chrome&type=xhttp&path=%2Fassets%2Fnlrelay01%2F&mode=auto#US美国(ProxyGo免费节点分享)<br>trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&type=tcp&headerType=none#US美国(ProxyGo免费节点分享)<br>vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.136:443?encryption=none&security=reality&sni=fc82dfx.nl8.h1clayd.click&fp=ios&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&sid=7b2b1a14a6e0630d&type=xhttp&path=%2F0616f2d729aa&mode=auto#US美国(ProxyGo免费节点分享)<br>vless://9f534ac4-3c58-4a16-8b74-13dff09a0cf1@8.35.211.73:2087?encryption=none&security=tls&sni=d39333476.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=d39333476.pages.dev&path=%2Fresource#US美国(ProxyGo免费节点分享)<br>
+> vless://4859c235-2530-4062-9a0b-ea859cbbf861@5.45.119.170:8443?encryption=none&security=tls&sni=1.proxy2.us.ci.&fp=ios&alpn=h3%2Ch2%2Chttp%2F1.1&type=ws&host=1.proxy2.us.ci.&path=%2F%3Fed%3D2560#(ProxyGo免费节点分享)<br>vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.88.183.55:443?encryption=none&security=reality&sni=bdc5a0t.lt3.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none#(ProxyGo免费节点分享)<br>wireguard://2PdIoQgtmQ11bJCJey7%2BEcIw05fiNwSz8Z60DcXw%2FXc%3D@8.6.112.175:903?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2%2F32&mtu=1280#(ProxyGo免费节点分享)<br>vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.125:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=chrome&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none&host=55661dt.nl9.hopnode.icu#(ProxyGo免费节点分享)<br>vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@164.5.225.125:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&type=tcp&headerType=none#(ProxyGo免费节点分享)<br>vless://1cb47241-7a0b-4c21-85b6-b4833772487c@217.60.60.38:443?encryption=none&security=tls&sni=iok.yunn.me&fp=chrome&type=ws&host=iok.yunn.me&path=%2Finfo%2Fdocument%2Fproxyip%3DProxyIP.US.CMLiussss.net%3Fed%3D2560#(ProxyGo免费节点分享)<br>
 > 
 
 ## 订阅地址：
