@@ -12,7 +12,7 @@
 
 ## 订阅地址：
 
-> https://sub.proxygo.org/v2ray.php?key=dfc321ddad1ab7403794f3d42ab57f73
+> https://sub.proxygo.org/v2ray.php?key=74f9ba6ab198b01f76ada4bebca97499
 > 
 
 ## **Clash、SS等客户端订阅地址一键转换：**
