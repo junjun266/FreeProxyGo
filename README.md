@@ -1,13 +1,13 @@
 # 免费订阅
 
-## 最近成功采集（2026-12-22 09:58:51）
+## 最近成功采集（2026-12-23 11:02:40）
 
 > 点击关注[**Telegram订阅频道**](https://t.me/proxygogogo)，可第一时间获得推送，每日定时发布，免费节点订阅。
 > 
 
 ## 节点列表（这里仅展示部分节点，查看全部节点请订阅）
 
-> trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@108.62.160.192:8443?allowInsecure=1&insecure=1&security=tls&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Ftr%2FxgIpW572ghv1vWk0aW9%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>vless://4859c235-2530-4062-9a0b-ea859cbbf861@104.17.22.231:443?encryption=none&security=tls&sni=1.proxy2.us.ci.&fp=ios&alpn=h3%2Ch2%2Chttp%2F1.1&type=ws&host=1.proxy2.us.ci.&path=%2F%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>vless://0991a0c4-0ee5-4213-af89-7ad589f853f3@188.114.98.112:80?encryption=none&security=none&type=ws&host=elenaaaaaaaaaa.cloudns.pro.&path=%2FELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>trojan://e7TTceggMwUMg%2BaFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&fp=chrome&type=ws&path=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>trojan://e7TTceggMwUMg%2BaFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&type=ws&path=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>vless://9f534ac4-3c58-4a16-8b74-13dff09a0cf1@8.35.211.73:2087?encryption=none&security=tls&sni=d39333476.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=d39333476.pages.dev&path=%2Fresource#US美国(ProxyGo免费节点分享)<br>
+> vless://166d4362-62c4-4ae4-a8b7-4ccfe808d360@ln.edu.hk:443?encryption=none&security=tls&sni=career-dish-diamond-campbell.trycloudflare.com&type=ws&host=career-dish-diamond-campbell.trycloudflare.com&path=%2F203a4e795975a9ea%3Fed%3D2560#AU澳大利亚(ProxyGo免费节点分享)<br>vless://4859c235-2530-4062-9a0b-ea859cbbf861@103.224.84.7:443?encryption=none&security=tls&sni=1.proxy2.us.ci.&fp=ios&alpn=h3%2Ch2%2Chttp%2F1.1&type=ws&host=1.proxy2.us.ci.&path=%2F%3Fed%3D2560#AU澳大利亚(ProxyGo免费节点分享)<br>wireguard://KEeuUuY%2BSnmMzlogzyOVH%2B50jUtjlcro3HyafPHIKHk%3D@188.114.98.181:8886?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2%2F32&mtu=1280#AU澳大利亚(ProxyGo免费节点分享)<br>trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@108.62.160.192:8443?allowInsecure=1&insecure=1&security=tls&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Ftr%2FxgIpW572ghv1vWk0aW9%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>vless://0991a0c4-0ee5-4213-af89-7ad589f853f3@188.114.98.112:80?encryption=none&security=none&type=ws&host=elenaaaaaaaaaa.cloudns.pro.&path=%2FELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>trojan://e7TTceggMwUMg%2BaFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&fp=chrome&type=ws&path=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>
 > 
 
 ## 订阅地址：
