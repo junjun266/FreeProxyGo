@@ -1,13 +1,13 @@
 # 免费订阅
 
-## 最近成功采集（2026-12-25 14:08:52）
+## 最近成功采集（2026-12-26 11:11:00）
 
 > 点击关注[**Telegram订阅频道**](https://t.me/proxygogogo)，可第一时间获得推送，每日定时发布，免费节点订阅。
 > 
 
 ## 节点列表（这里仅展示部分节点，查看全部节点请订阅）
 
-> trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@108.62.160.192:8443?allowInsecure=1&insecure=1&security=tls&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Ftr%2FxgIpW572ghv1vWk0aW9%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>vless://0991a0c4-0ee5-4213-af89-7ad589f853f3@188.114.98.112:80?encryption=none&security=none&type=ws&host=elenaaaaaaaaaa.cloudns.pro.&path=%2FELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>trojan://e7TTceggMwUMg%2BaFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&fp=chrome&type=ws&path=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>trojan://e7TTceggMwUMg%2BaFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&type=ws&path=%2Ftr%2FSIeRkg2QvR2Zcpu0SeEMow%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>vless://9f534ac4-3c58-4a16-8b74-13dff09a0cf1@8.35.211.73:2087?encryption=none&security=tls&sni=d39333476.pages.dev&fp=chrome&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&type=ws&host=d39333476.pages.dev&path=%2Fresource#US美国(ProxyGo免费节点分享)<br>trojan://vP%21XvZBNdw.e%2AddSgmH%21@188.114.96.3:2096?security=tls&sni=n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Ftr%2FZFttmjSqvda5ohOQ%3Fed%3D2560#US美国(ProxyGo免费节点分享)<br>
+> vless://54a84681-99f5-4cff-b42a-832746b0877d@icook.hk:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F#US美国(ProxyGo免费节点分享)<br>vless://54a84681-99f5-4cff-b42a-832746b0877d@www.fiverr.com:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F#US美国(ProxyGo免费节点分享)<br>vless://54a84681-99f5-4cff-b42a-832746b0877d@www.fiverr.com:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&type=ws&host=xx.jimobenpao.com&path=%2F#US美国(ProxyGo免费节点分享)<br>vless://57715fc4-f787-4e90-9eb2-53fa515fbf37@spsudu.pages.dev:443?encryption=none&security=tls&sni=spsudu.pages.dev&type=ws&host=spsudu.pages.dev&path=%2F#US美国(ProxyGo免费节点分享)<br>wireguard://eGpcqvonUvA7%2Fm1lcaERbf2opGESbp375ieSliLc3WU%3D@8.6.112.100:878?publickey=bmXOC%2BF1FxEMF9dyiK2H5%2F1SUtzH0JuVo51h2wPfgyo%3D&address=172.16.0.2%2F32%2C2606%3A4700%3A110%3A8af2%3A447b%3Aa9b9%3Ab420%3Aebff%2F128&mtu=1420#US美国(ProxyGo免费节点分享)<br>vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.47.36:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F#US美国(ProxyGo免费节点分享)<br>
 > 
 
 ## 订阅地址：
